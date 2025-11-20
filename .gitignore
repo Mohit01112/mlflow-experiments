@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# --- Virtual Environments ---
+venv/
+env/
+.venv/
+*.egg-info/
+*.egg
+
+# --- MLflow ---
+mlruns/
+mlartifacts/
+**/mlruns/
+**/mlartifacts/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code ---
+.vscode/
+.settings/
+
+# --- Environment Files ---
+*.env
+*.yaml
+*.yml
+
+# --- Build / Distribution ---
+build/
+dist/
+*.spec
+
+# --- Cache Files ---
+.cache/
+*.db
+
+# --- OneDrive Conflicts ---
+*.tmp
+~$*
